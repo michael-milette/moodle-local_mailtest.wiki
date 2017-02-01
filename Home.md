@@ -4,7 +4,6 @@ This is where you will find documentation for the eMailTest plugin for Moodle. T
 
 * System Requirements
 * Installation / Uninstallation
-* Form Templates
-* About Emailtest for Moodle
+* About eMailTest for Moodle
 
 
