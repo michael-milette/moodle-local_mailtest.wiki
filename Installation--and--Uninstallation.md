@@ -1,3 +1,7 @@
+Quick installation
+------------------
+You can install the plugin directly into your existing Moodle site through the eMailTest plugin page on Moodle.org. You will need to be logged in to do it. See https://moodle.org/plugins/local_mailtest
+
 Installation and Update
 -----------------------
 Install the plugin, like any other plugin, to the following folder:
@@ -6,9 +10,7 @@ Install the plugin, like any other plugin, to the following folder:
 
 See http://docs.moodle.org/32/en/Installing_plugins for details on installing Moodle plugins.
 
-Alternatively, you may install the plugin directly into your Moodle site through the eMailTest plugin page on Moodle.org. See https://moodle.org/plugins/local_mailtest
-
-There are no special considerations required for updating the plugin. Just replace the existing files with the updated version,d got to Site Administration > Notifications and follow the prompts.
+There are no special considerations required to update the plugin to the latest version. Just replace the existing files with the updated version, go to Site Administration > Notifications and follow the prompts.
 
 Uninstallation
 --------------
