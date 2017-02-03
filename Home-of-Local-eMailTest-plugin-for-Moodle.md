@@ -16,7 +16,7 @@ Copyright
 ---------
 Copyright © 2015-2017 TNG Consulting Inc. - http://www.tngconsulting.ca/
 
-This file is part of MailTest/eMailTest for Moodle - http://moodle.org/
+The information contained in this wiki is part of MailTest/eMailTest for Moodle - http://moodle.org/
 
 eMailTest is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
