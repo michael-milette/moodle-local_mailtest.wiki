@@ -51,10 +51,18 @@ Answer: As of Moodle 3.2, use of the no-reply email address is no longer optiona
 
 **Question: Why do I see a message about cron not having run for at least 24 hours?**
 
-Answer: IMPORTANT - See https://docs.moodle.org/32/en/Cron . If a link is included within the message, clicking it will cause Moodle to try sending queued messages immediately. However, future message will still not be sent automatically. Clicking the link instead of configuring cron will just hide the notice for 24 hours after which it will return until you fix this issue.
+Answer: IMPORTANT - See https://docs.moodle.org/35/en/Cron . If a link is included within the message, clicking it will cause Moodle to try sending queued messages immediately. However, future message will still not be sent automatically. Clicking the link instead of configuring cron will just hide the notice for 24 hours after which it will return until you fix this issue.
 
 If for some reason you are unable to setup an automated cron job and don't see the link, you can enable the link and allow remote running of the cron job by going to Site administration >Security > Site Policies and unchecking **Cron execution via command line only**. For a little extra security, also set a **Cron password for remote access**.
 
 **Question: Why do I see some debugging code in the communications log even though debugging is turned off?**
 
 Answer: Moodle does some validation before sending an email and can display some useful information so we've enabled some minimal display of debugging information. Informative lines start with **email_to_user**. You can ignore the line number references that follow the information line.
+
+**Question: Are there any security considerations?**
+
+Answer: This plugin allows administrators to submit an email through a web form which is restricted to logged in Moodle administrators only. The eMail Test plugin does not store any personal data about any user.
+
+**I am not sure if the problem is with Moodle, my mail server or my firewall. What should I do?**
+
+Answer: The problem is very unlikely to be Moodle. Moodle is used by organization in virtually every country of the world. If there was a problem, someone would have spoken up by now. That said, it could be your email settings. To find out if it is potentially your Moodle settings or firewall, or if it is you mail server, try setting Moodle up to use Gmail as your email server. If it works, it is very likely your email settings. If it doesn't, you might have a firewall blocking email traffic or your email server is incorrectly configured.
