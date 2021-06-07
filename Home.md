@@ -2,7 +2,7 @@ The Moodle-local_mailtest Wiki!
 
 This is where you will find documentation for the eMailTest plugin for Moodle. Got some tips or troubleshooting techniques to share? We would love to hear from you.
 
-IMPORTANT: Be sure to also read the [README.md](https://github.com/michael-milette/moodle-local_mailtest/blob/master/README.md) file. It contains lots of useful information including an FAQ to help you troubleshot your email delivery issues.
+IMPORTANT: Be sure to also read the [README.md](https://github.com/michael-milette/moodle-local_mailtest/blob/master/README.md) file. It contains lots of useful information including some FAQs not listed in this Wiki which can also help you troubleshot your email delivery issues.
 
 ## What is the eMailTest plugin for Moodle?
 
