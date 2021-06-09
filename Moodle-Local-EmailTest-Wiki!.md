@@ -12,7 +12,7 @@ Once the test email has been sent, you will need to check your email in-box to c
 
 Copyright
 ---------
-Copyright © 2015-2017 TNG Consulting Inc. - http://www.tngconsulting.ca/
+Copyright © 2015-2021 TNG Consulting Inc. - http://www.tngconsulting.ca/
 
 The information contained in this wiki is part of MailTest/eMailTest for Moodle - http://moodle.org/
 
